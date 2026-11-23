@@ -1,0 +1,6 @@
+PASCAL_test/images/2014_000639.jpg
+PASCAL_test/images/2014_000660.jpg
+PASCAL_test/images/2014_000703.jpg
+LOD_test/images/DSC01482.jpg
+LOD_test/images/DSC01499.jpg
+LOD_test/images/DSC01593.jpg

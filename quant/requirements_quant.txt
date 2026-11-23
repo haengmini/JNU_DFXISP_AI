@@ -1,0 +1,2 @@
+# Pinned wheel for Vitis AI 3.5 quantization/compilation inside xilinx/vitis-ai-pytorch-cpu:latest
+ultralytics==8.3.0

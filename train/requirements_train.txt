@@ -1,0 +1,6 @@
+# Pinned pure-Python dependencies for CPU training inside xilinx/vitis-ai-pytorch-cpu:latest (Python 3.8.6)
+# ultralytics 8.2.103 preserves the Conv-Conv Detect.cv3 head (355 keys) matching models/yolov8n/yolov8n.pt.
+ultralytics==8.2.103
+py-cpuinfo==9.0.0
+ultralytics-thop==2.0.14
+seaborn==0.13.2

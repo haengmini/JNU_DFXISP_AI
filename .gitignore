@@ -13,3 +13,7 @@ __pycache__/
 # Test datasets (ZIP archives are intentionally included)
 dataset/LOD_test/
 dataset/PASCAL_test/
+
+# Local-only workspace & document build artifacts
+work/
+*.docx

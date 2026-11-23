@@ -1,0 +1,8 @@
+# Template dataset config for demo training (prepare_demo_data.py writes a resolved copy into work/demo_data/data.yaml)
+path: ../work/demo_data
+train: images/train
+val: images/val
+names:
+  0: person
+  1: car
+  2: bicycle
