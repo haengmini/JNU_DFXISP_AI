@@ -16,4 +16,10 @@ dataset/PASCAL_test/
 
 # Local-only workspace & document build artifacts
 work/
+vivado_workspace/
+ip_repo/
 *.docx
+
+# Vivado 세션 로그 및 저널
+/vivado/vivado*.log
+/vivado/vivado*.jou
