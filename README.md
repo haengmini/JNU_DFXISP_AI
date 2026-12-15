@@ -9,8 +9,10 @@ AMD ZCU104(`DPUCZDX8G`, B4096, 지문 `0x101000056010407`) 기반 **DFXISP** 튜
 ```text
 JNU_DFXISP_AI/
 ├── docs/
-│   ├── ch3_vitis_ai.pdf              # 3장 튜토리얼 문서 (PDF)
-│   └── ch4_vivado_dpu.pdf            # 4장 튜토리얼 문서 (Vivado DPU 추가·XSA 생성)
+│   ├── ch3_vitis_ai.pdf              # 3장 튜토리얼 문서 (문서형 PDF)
+│   ├── ch3_vitis_ai_slides.pdf       # 3장 튜토리얼 슬라이드 (슬라이드형 PDF)
+│   ├── ch4_vivado_dpu.pdf            # 4장 튜토리얼 문서 (문서형 PDF)
+│   └── ch4_vivado_dpu_slides.pdf     # 4장 튜토리얼 슬라이드 (슬라이드형 PDF)
 ├── models/yolov8n/
 │   └── yolov8n.pt                    # 제공 연구 모델 (3클래스, 355키, SiLU)
 ├── arch/
@@ -46,7 +48,9 @@ JNU_DFXISP_AI/
 
 ## 시작하기
 
-1. 3장은 [docs/ch3_vitis_ai.pdf](docs/ch3_vitis_ai.pdf), 4장은 [docs/ch4_vivado_dpu.pdf](docs/ch4_vivado_dpu.pdf)를 열고 절차를 따라 진행합니다.
+1. 아래 두 가지 형식 중 편한 문서를 선택해 절차를 따라 진행합니다.
+   - **3장 (Vitis AI):** [문서형 PDF](docs/ch3_vitis_ai.pdf) · [슬라이드형 PDF](docs/ch3_vitis_ai_slides.pdf)
+   - **4장 (Vivado DPU):** [문서형 PDF](docs/ch4_vivado_dpu.pdf) · [슬라이드형 PDF](docs/ch4_vivado_dpu_slides.pdf)
 2. 데이터셋은 [dataset/README.md](dataset/README.md) 안내에 따라 `dataset/LOD_test/`, `dataset/PASCAL_test/`에 두거나 `--dataset <경로>` 인자로 지정합니다.
 3. **[3장]** 학습 데모(20장, 절차 익히기용):
 

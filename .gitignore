@@ -23,3 +23,5 @@ ip_repo/
 # Vivado 세션 로그 및 저널
 /vivado/vivado*.log
 /vivado/vivado*.jou
+
+*.pptx
