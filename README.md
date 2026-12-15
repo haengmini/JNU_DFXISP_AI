@@ -71,3 +71,13 @@ bash quant/run_quant.sh all --dataset ./dataset --model ./work/train_demo/weight
 - **대상 컨테이너(3장):** `xilinx/vitis-ai-pytorch-cpu:latest` (Vitis AI 3.5, CPU 전용)
 - **대상 도구(4장):** Vivado 2024.1 (Ubuntu PC, `DPUCZDX8G_v4_1_0` IP Repo)
 - **보드 필요 여부:** 3장·4장 모두 불필요 (5장은 PC에서 이미지 빌드, 6장은 보드 부팅 및 DPU 추론)
+
+## 전체 튜토리얼 저장소
+
+| 구분 | 내용 | 저장소 |
+|---|---|---|
+| 전체 안내 | 튜토리얼 목차 및 테스트 데이터셋(`Dataset/`) | [JNU_DFXISP_Tutorials](https://github.com/haengmini/JNU_DFXISP_Tutorials) |
+| 1장 | Vitis HLS로 Normal ISP 생성 | [JNU_DFXISP_ISP](https://github.com/haengmini/JNU_DFXISP_ISP) |
+| 2장 | DFX 전환 제어 회로와 부분 재구성 통합 | [JNU_DFXISP_DFX](https://github.com/haengmini/JNU_DFXISP_DFX) |
+| 3 · 4장 | Vitis AI 양자화·컴파일, Vivado DPU 통합 및 XSA 생성 (현재 저장소) | [JNU_DFXISP_AI](https://github.com/haengmini/JNU_DFXISP_AI) |
+| 5장 | 통합 XSA로 PetaLinux 이미지 빌드·패키징 | [JNU_DFXISP_Petalinux](https://github.com/haengmini/JNU_DFXISP_Petalinux) |
